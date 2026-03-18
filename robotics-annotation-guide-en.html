@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robot Manipulation Annotation Guide</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.8;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        h1 { color: #2c3e50; border-bottom: 3px solid #3498db; padding-bottom: 10px; }
+        h2 { color: #34495e; margin-top: 40px; }
+        h3 { color: #7f8c8d; }
+        h4 { color: #5d6d7e; }
+        .section { background: white; padding: 20px; margin: 20px 0; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .example { background: #ecf0f1; padding: 15px; margin: 10px 0; border-left: 4px solid #3498db; }
+        .video-container { margin: 20px 0; }
+        video { max-width: 100%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); }
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin: 20px 0; }
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background: #3498db; color: white; }
+        .note { background: #fff3cd; padding: 15px; border-radius: 5px; margin: 15px 0; }
+        .important { background: #ffe6e6; border-left: 4px solid #e74c3c; padding: 15px; margin: 10px 0; }
+        .checklist { list-style: none; padding: 0; }
+        .checklist li { padding: 8px 0; }
+        code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
+        .toc { background: #e8f4f8; padding: 20px; border-radius: 8px; margin: 20px 0; }
+        .toc ul { list-style-type: decimal; }
+        a { color: #3498db; }
+        
+        /* Bold and highlight styles */
+        .emphasis { font-weight: bold; color: #e74c3c; }
+        .highlight { background-color: #fff59d; padding: 2px 4px; border-radius: 3px; }
+        .key-term { font-weight: bold; color: #2c3e50; }
+        
+        strong { font-weight: bold; }
+        b { font-weight: bold; }
+        
+        ul li, ol li { margin: 8px 0; }
+        
+        .keyword-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 10px;
+            margin: 15px 0;
+        }
+        .keyword-card {
+            background: #f8f9fa;
+            padding: 10px;
+            border-radius: 5px;
+            border-left: 3px solid #3498db;
+        }
+        .keyword-card .en { font-weight: bold; color: #2c3e50; }
+        .keyword-card .zh { color: #7f8c8d; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+
+<h1>🤖 Robot Manipulation Annotation Guide</h1>
+
+<div class="toc">
+    <h2>📋 Table of Contents</h2>
+    <ul>
+        <li><a href="#recruitment">1. Recruitment Requirements</a></li>
+        <li><a href="#software">2. Software Tutorial</a></li>
+        <li><a href="#itag">3. ITag Annotation Instructions</a></li>
+        <li><a href="#immersive-translate">4. Immersive Translate Plugin</a></li>
+        <li><a href="#annotation-standard">5. Annotation Standards</a></li>
+        <li><a href="#basic-consensus">6. Basic Consensus</a></li>
+        <li><a href="#fine-grained">7. Fine-Grained Instruction</a></li>
+    </ul>
+</div>
+
+<div class="section" id="recruitment">
+    <h2>1. Recruitment Requirements</h2>
+    
+    <h3>English Requirements</h3>
+    <ul>
+        <li><span class="keyword">Must have English reading proficiency</span> (CET-4 or above)</li>
+        <li>Able to correct AI annotation errors</li>
+        <li><strong>Strong attention to spatial understanding</strong></li>
+    </ul>
+    
+    <h3>Other Requirements</h3>
+    <ul>
+        <li><strong>Patience</strong>: Must be able to annotate carefully according to guidelines</li>
+        <li><strong>Recruitment: 20 annotators</strong></li>
+    </ul>
+</div>
+
+<div class="section" id="software">
+    <h2>2. Software Tutorial</h2>
+    <p>This section covers the ITag annotation platform and related tools.</p>
+</div>
+
+<div class="section" id="itag">
+    <h2>3. ITag Annotation Instructions</h2>
+    
+    <div class="important">
+        <strong>⚠️ IMPORTANT: Task Package Submission Rule</strong><br><br>
+        <span class="emphasis">You MUST complete ALL tasks in the current task package before submitting.</span><br>
+        If you submit an incomplete task package, it will be <strong>RETURNED</strong> and you must <strong>REDO all tasks</strong>.
+    </div>
+    
+    <div class="example">
+        <img src="https://ericsxt.github.io/robotics-annotation-guide/assets/images/SubmitTask.png" alt="Task Submission" style="max-width:100%;height:auto;">
+        <p><em>Correct: Complete all tasks → Submit</em></p>
+    </div>
+    
+    <h3>Video Quality Issues</h3>
+    <p>If you encounter videos with poor quality that cannot be annotated:</p>
+    <ul>
+        <li>Enter <strong>"error"</strong> in the corresponding position</li>
+        <li>Do not attempt to guess or fill in false information</li>
+    </ul>
+    
+    <div class="example">
+        <img src="https://ericsxt.github.io/robotics-annotation-guide/assets/images/DeletePicture.png" alt="Error Input" style="max-width:100%;height:auto;">
+    </div>
+</div>
+
+<div class="section" id="immersive-translate">
+    <h2>4. Immersive Translate Plugin Installation</h2>
+    
+    <p>To better read English content, it is recommended to install the "Immersive Translate" plugin in Google Chrome.</p>
+    
+    <h3>Installation Steps</h3>
+    <ol>
+        <li><strong>Open Chrome Web Store</strong>: Visit <a href="https://chromewebstore.google.com/detail/immersive-translate-web-p/bpoadfkcbjbfhfodiogcnhhhpibjhbnh">Immersive Translate - Chrome Web Store</a></li>
+        <li><strong>Click "Add to Chrome"</strong>: Click the blue "Add to Chrome" button in the top right</li>
+        <li><strong>Confirm installation</strong>: Click "Add extension" in the popup dialog</li>
+        <li><strong>Done</strong>: The Immersive Translate icon will appear in your browser's top right</li>
+    </ol>
+    
+    <h3>Usage Tips</h3>
+    <ul>
+        <li><strong>Keyboard shortcut translation</strong>: Press <span class="highlight">Alt + A</span> (Windows) or <span class="highlight">Option + A</span> (Mac) to translate the current page</li>
+        <li><strong>Bilingual对照</strong>: After translation, the page shows both original and translated text for easy comparison</li>
+        <li><strong>Word selection translation</strong>: Select any text and a translation popup will appear automatically</li>
+    </ul>
+    
+    <div class="note">
+        💡 <strong>TIP</strong>: This plugin is <strong>FREE</strong> to use and supports multiple translation engines. <span class="highlight">Highly recommended</span> for reading English annotation content.
+    </div>
+</div>
+
+<div class="section" id="annotation-standard">
+    <h2>5. Annotation Standards</h2>
+    <p>This section defines the core annotation standards for robot manipulation tasks.</p>
+</div>
+
+<div class="section" id="basic-consensus">
+    <h2>6. Basic Consensus</h2>
+    
+    <h3>Direction System</h3>
+    <p><span class="emphasis">All directions follow a ROBOT-CENTRIC LEFT-HAND COORDINATE SYSTEM</span>, unless otherwise specified.</p>
+    <p><strong>Always describe actions from the robot's perspective</strong> to eliminate ambiguity.</p>
+    
+    <div class="example">
+        <img src="https://ericsxt.github.io/robotics-annotation-guide/assets/images/HeadFigue.png" alt="Coordinate System" style="width:100%;max-width:260px;">
+    </div>
+    
+    <h4 id="coordinate-system">(1) Coordinate System</h4>
+    <table>
+        <tr>
+            <th>Axis</th>
+            <th>Origin</th>
+            <th><span class="highlight">Positive Direction</span></th>
+            <th><span class="highlight">Negative Direction</span></th>
+        </tr>
+        <tr>
+            <td><strong>X Axis</strong> (Forward/Backward)</td>
+            <td rowspan="3">Robot base or self-perspective center</td>
+            <td><strong>Forward</strong> (move forward)</td>
+            <td><strong>Backward</strong> (move backward)</td>
+        </tr>
+        <tr>
+            <td><strong>Y Axis</strong> (Left/Right)</td>
+            <td><strong>Right</strong> (move right)</td>
+            <td><strong>Left</strong> (move left)</td>
+        </tr>
+        <tr>
+            <td><strong>Z Axis</strong> (Up/Down)</td>
+            <td><strong>Up</strong> (move up, away from ground)</td>
+            <td><strong>Down</strong> (move down, toward ground)</td>
+        </tr>
+    </table>
+    
+    <h4 id="front-behind">(2) "Front" vs "Back"</h4>
+    <p>The side <strong>closer to the robot</strong> is the <span class="emphasis">FRONT</span>; the side <strong>farther from the robot</strong> is the <span class="emphasis">BACK</span>.</p>
+    
+    <div class="example">
+        <p><strong>Example:</strong></p>
+        <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/berkeley_fanuc_manipulation_Use_the_stick_to_swipe_the_cup_ep140.mp4" controls preload="metadata" aria-label="Stick pushing cup"></video>
+        <p><em>Pick up the stick and rotate it <strong>counter-clockwise</strong> to the <strong>front</strong> of cup, then lower it little bit, and rotate it <strong>clockwise</strong>, to push the cup to the <strong>further side</strong>.</em></p>
+    </div>
+    
+    <h4 id="ambiguity">(3) Disambiguation - Use "Closer Side" or "Further Side"</h4>
+    <p>When "forward" or "backward" is ambiguous, <span class="emphasis">PRIORITIZE using CLOSER SIDE and FURTHER SIDE</span> - descriptions relative to the robot.</p>
+    
+    <table>
+        <tr>
+            <th>Ambiguous (❌)</th>
+            <th>Clear (✅)</th>
+        </tr>
+        <tr>
+            <td>move it to the front</td>
+            <td>move it to the <strong>closer side</strong></td>
+        </tr>
+        <tr>
+            <td>put it behind</td>
+            <td>put it on the <strong>further side</strong></td>
+        </tr>
+    </table>
+</div>
+
+<div class="section" id="fine-grained">
+    <h2>7. Fine-Grained Instruction</h2>
+    
+    <p>Each fine-grained annotation is evaluated from <span class="emphasis">SEVEN COMPLEMENTARY DIMENSIONS</span>:</p>
+    
+    <div class="keyword-grid">
+        <div class="keyword-card">
+            <div class="en">1. Contact Region</div>
+            <div class="zh">Where does the gripper touch?</div>
+        </div>
+        <div class="keyword-card">
+            <div class="en">2. Object Disambiguation</div>
+            <div class="zh">Which specific object?</div>
+        </div>
+        <div class="keyword-card">
+            <div class="en">3. Placement Specification</div>
+            <div class="zh">Where to place?</div>
+        </div>
+        <div class="keyword-card">
+            <div class="en">4. Action Orientation</div>
+            <div class="zh">Direction & orientation?</div>
+        </div>
+        <div class="keyword-card">
+            <div class="en">5. Interaction with Objects</div>
+            <div class="zh">Any object interaction?</div>
+        </div>
+        <div class="keyword-card">
+            <div class="en">6. Success/Failure</div>
+            <div class="zh">Success, fail, or retry?</div>
+        </div>
+        <div class="keyword-card">
+            <div class="en">7. Gripper State</div>
+            <div class="zh">Open, closed, insert?</div>
+        </div>
+    </div>
+    
+    <h3 id="contact-region">1. Contact Region</h3>
+    <p><span class="emphasis">CLEARLY SPECIFY</span> the specific part of the object that the gripper contacts.</p>
+    
+    <div class="video-grid">
+        <div class="video-container">
+            <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/uiuc_d3field_Dummy_instruction_ep7.mp4" controls preload="metadata" aria-label="Grasp handle"></video>
+            <p><em>pick up the <strong>handle</strong> of the cup from the top</em></p>
+        </div>
+        <div class="video-container">
+            <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/Dummy_instruction_ep18.mp4" controls preload="metadata" aria-label="Grasp rim"></video>
+            <p><em>pick up the <strong>rim</strong> of the cup</em></p>
+        </div>
+    </div>
+    
+    <table>
+        <tr>
+            <th>Contact Part</th>
+            <th>English</th>
+            <th>Chinese</th>
+        </tr>
+        <tr><td><strong>把手</strong></td><td>handle</td><td>把手</td></tr>
+        <tr><td><strong>杯沿/碗边</strong></td><td>rim</td><td>杯沿/碗边</td></tr>
+        <tr><td><strong>顶部</strong></td><td>top</td><td>顶部</td></tr>
+        <tr><td><strong>底部</strong></td><td>bottom</td><td>底部</td></tr>
+        <tr><td><strong>中段</strong></td><td>middle part</td><td>中段</td></tr>
+        <tr><td><strong>左侧/右侧</strong></td><td>left side / right side</td><td>左侧/右侧</td></tr>
+    </table>
+    
+    <h3 id="object-disambiguation">2. Object Disambiguation</h3>
+    <p>When there are similar objects, <span class="emphasis">THE DESCRIPTION MUST UNIQUELY IDENTIFY THE TARGET</span>. Common strategies include:</p>
+    
+    <h4>(1) Relative Position <span class="highlight">相对位置</span></h4>
+    <div class="video-container">
+        <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/bridge_put_knife_in_pot_cardboard_fen_ep24293.mp4" controls preload="metadata" aria-label="Knife to pot"></video>
+        <p><em>Grasp the <strong>yellow handle</strong> of the knife and put it into the <strong>orange pot on the left</strong>, with the yellow handle touching the bottom.</em></p>
+    </div>
+    
+    <h4>(2) Color or Appearance <span class="highlight">颜色或外观</span></h4>
+    <div class="video-grid">
+        <div class="video-container">
+            <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/berkeley_rpt_converted_externally_to_rlds_pick_an_object_from_the_bin_ep30.mp4" controls preload="metadata" aria-label="Red cube"></video>
+            <p><em>pick up the <strong>red</strong> cube from the bin</em></p>
+        </div>
+        <div class="video-container">
+            <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/stack_cups_on_top_of_each_othe_ep872.mp4" controls preload="metadata" aria-label="Stack cups"></video>
+            <p><em>Stack the <strong>blue</strong> cup on top of the <strong>white</strong> cup, then stack the <strong>iron</strong> cup on top of the stacked cups on the left side of the table.</em></p>
+        </div>
+    </div>
+    
+    <h4>(3) Layer or Container Position <span class="highlight">层级或容器位置</span></h4>
+    <div class="video-grid">
+        <div class="video-container">
+            <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/utaustin_mutex_With_caution,_bring_your_gripp_ep28.mp4" controls preload="metadata" aria-label="Top drawer"></video>
+            <p><em>Pull to open the <strong>top level</strong> drawer</em></p>
+        </div>
+        <div class="video-container">
+            <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/Please_adjust_your_gripper_to__ep150.mp4" controls preload="metadata" aria-label="Second drawer"></video>
+            <p><em>Pull to open the <strong>second level</strong> drawer</em></p>
+        </div>
+    </div>
+    
+    <h3 id="placement-specification">3. Placement Specification</h3>
+    <p><span class="emphasis">SPECIFY</span> the final position of the object, the reference object, and the final pose when necessary.</p>
+    
+    <h4>(1) Relative to Other Objects <span class="highlight">相对其他物体</span></h4>
+    <div class="video-grid">
+        <div class="video-container">
+            <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/utaustin_mutex_Kindly_employ_your_clamp_to_so_ep64.mp4" controls preload="metadata" aria-label="Bread to oven"></video>
+            <p><em>Pick up the <strong>blue bread</strong> and place it in the <strong>middle of the oven pan</strong>, then push the oven pan closed.</em></p>
+        </div>
+        <div class="video-container">
+            <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/berkeley_fanuc_manipulation_Pick_up_the_object_under_the_t_ep388.mp4" controls preload="metadata" aria-label="Under table"></video>
+            <p><em>Pick up the object <strong>under the table from left</strong> and put it <strong>on top of the table</strong>.</em></p>
+        </div>
+    </div>
+    
+    <h4>(2) Absolute Position Relative to Robot <span class="highlight">相对机器人绝对位置</span></h4>
+    <div class="video-container">
+        <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/bridge_Place_the_fork_between_the_pot_ep4585.mp4" controls preload="metadata" aria-label="Fork placement"></video>
+        <p><em>Grasp the <strong>red handle</strong> of the fork, lift it up, place it on <strong>closer side</strong> of you</em></p>
+    </div>
+    
+    <h4>(3) Final Pose or State <span class="highlight">最终姿态或状态</span></h4>
+    <div class="video-grid">
+        <div class="video-container">
+            <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/fractal20220817_data_pick_blue_plastic_bottle_from__ep41798.mp4" controls preload="metadata" aria-label="Bottle upright"></video>
+            <p><em>Grasp the <strong>middle part</strong> of the plastic bottle that is <strong>standing upright</strong> in the white bowl, then place it <strong>upright</strong> on the table to the right of the bowl.</em></p>
+        </div>
+        <div class="video-container">
+            <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/knock_water_bottle_over_ep347.mp4" controls preload="metadata" aria-label="Bottle flat"></video>
+            <p><em>Grasp the middle part of the upright plastic bottle, rotate it <strong>90 degrees counterclockwise</strong>, and place it <strong>flat</strong> on the table with its cap pointing to the left.</em></p>
+        </div>
+    </div>
+    
+    <div class="video-container">
+        <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/bridge_upright_metal_pot_cardboard_fe_ep20542.mp4" controls preload="metadata" aria-label="Pot upright"></video>
+        <p><em>Grasp one handle of the <strong>flipped pot</strong> and rotate <strong>90 degrees clockwise</strong> to make it <strong>upright</strong> on the left side of board.</em></p>
+    </div>
+    
+    <table>
+        <tr>
+            <th>Pose</th>
+            <th>English</th>
+            <th>Description</th>
+        </tr>
+        <tr><td><strong>直立</strong></td><td>upright</td><td>Vertical, standing</td></tr>
+        <tr><td><strong>平放</strong></td><td>flat</td><td>Horizontal, lying down</td></tr>
+        <tr><td><strong>倒扣</strong></td><td>upside down</td><td>Flipped over</td></tr>
+        <tr><td><strong>竖直</strong></td><td>vertically</td><td>In vertical orientation</td></tr>
+        <tr><td><strong>水平</strong></td><td>horizontally</td><td>In horizontal orientation</td></tr>
+    </table>
+    
+    <h3 id="action-orientation">4. Action Orientation</h3>
+    <p>When direction or orientation is important, <span class="emphasis">SPECIFY DIRECTION, COUNT, AND OVERALL MOVEMENT</span>.</p>
+    
+    <div class="video-grid">
+        <div class="video-container">
+            <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/robo_set_Drag_mug_right_to_left._ep216.mp4" controls preload="metadata" aria-label="Drag circle"></video>
+            <p><em>Drag the bowl <strong>clockwise</strong> for around <strong>3 circles</strong>.</em></p>
+        </div>
+        <div class="video-container">
+            <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/bc_z_drag_the_ceramic_bowl_in_a_cir_ep52.mp4" controls preload="metadata" aria-label="Rotate arm"></video>
+            <p><em>Grasp the ceramic bowl by the <strong>left rim</strong>, then rotate it <strong>counterclockwise for 5 times</strong>, sweeping away the grey sponge on the first rotation.</em></p>
+        </div>
+    </div>
+    
+    <div class="video-container">
+        <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/bc_z_place_fork_in_plastic_cup_ep4099.mp4" controls preload="metadata" aria-label="Insert fork"></video>
+        <p><em>First, pick up the fork by its <strong>head</strong>. Next, move the fork to the <strong>left</strong> and <strong>insert it vertically</strong> into the blue cup. Finally, release the fork inside the cup, leaving it <strong>upright</strong>.</em></p>
+    </div>
+    
+    <table>
+        <tr>
+            <th>Action</th>
+            <th>English</th>
+        </tr>
+        <tr><td><strong>抓住</strong></td><td>grasp / pick up</td></tr>
+        <tr><td><strong>放置</strong></td><td>place / put</td></tr>
+        <tr><td><strong>旋转</strong></td><td>rotate</td></tr>
+        <tr><td><strong>顺时针</strong></td><td>clockwise</td></tr>
+        <tr><td><strong>逆时针</strong></td><td>counterclockwise</td></tr>
+        <tr><td><strong>拖动</strong></td><td>drag</td></tr>
+        <tr><td><strong>推</strong></td><td>push</td></tr>
+        <tr><td><strong>拉</strong></td><td>pull</td></tr>
+        <tr><td><strong>插入</strong></td><td>insert</td></tr>
+        <tr><td><strong>扫开</strong></td><td>sweep away</td></tr>
+    </table>
+    
+    <h3 id="interaction">5. Interaction with Other Objects</h3>
+    <p><span class="emphasis">RECORD</span> secondary contacts between the manipulated object and surrounding objects, or between the gripper and neighboring objects.</p>
+    
+    <h4>(1) Object-Object Contact <span class="highlight">物体-物体接触</span></h4>
+    <div class="video-container">
+        <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/bridge_Place_the_blue_handled_utensil_ep7748.mp4" controls preload="metadata" aria-label="Utensil to pot"></video>
+        <p><em>Pick up the blue utensil at the middle blue handle part, and try to put it on the behind of the pot, while during the movement <strong>it hit the pot at the back rim</strong> and <strong>the pot oscillates a bit</strong>.</em></p>
+    </div>
+    
+    <h4>(2) Gripper-Object Contact <span class="highlight">夹爪-物体接触</span></h4>
+    <div class="video-container">
+        <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/drag_the_pepper_across_the_tab_ep827.mp4" controls preload="metadata" aria-label="Drag until touch"></video>
+        <p><em>Drag the green mug from <strong>right to left</strong> until <strong>the gripper touches the green strainer</strong>.</em></p>
+    </div>
+    
+    <h3 id="success-failure">6. Success/Failure Semantics</h3>
+    <p><span class="emphasis">RECORD</span> retries and explicit success or failure when needed.</p>
+    
+    <h4>(1) Repeated Attempts <span class="highlight">重复尝试</span></h4>
+    <div class="video-container">
+        <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/bc_z_drag_the_ceramic_bowl_in_a_cir_ep408.mp4" controls preload="metadata" aria-label="Repeated strike"></video>
+        <p><em><strong>Repeatedly</strong> strike the pepper with the left finger of the gripper until it is <strong>pushed off the table</strong>.</em></p>
+    </div>
+    
+    <h3 id="gripper-state">7. Gripper State</h3>
+    <p><span class="emphasis">OPEN/CLOSE ACTIONS ARE PART OF THE TRAJECTORY</span> and should be clearly annotated.</p>
+    
+    <div class="video-grid">
+        <div class="video-container">
+            <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/open_bottom_drawer_ep175.mp4" controls preload="metadata" aria-label="Insert claw"></video>
+            <p><em><strong>Insert</strong> a claw into the gap at the top of the bottom drawer, <strong>pull it outward</strong> to open the bottom drawer.</em></p>
+        </div>
+        <div class="video-container">
+            <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/open_bottom_drawer_ep195.mp4" controls preload="metadata" aria-label="Grasp surface"></video>
+            <p><em>Grasp the <strong>right side</strong> of the bottom drawer's front surface and <strong>pull it outward</strong> to open the drawer.</em></p>
+        </div>
+    </div>
+    
+    <h3 id="result-driven">Result-Driven Instructions</h3>
+    <p>These instructions describe the <span class="emphasis">DESIRED FINAL CONFIGURATION</span>, leaving motion planning to the model.</p>
+    
+    <div class="example">
+        <p><em>Make cup in front of you <strong>upside down</strong>.</em></p>
+        <p><em>Stack <strong>blue cup into</strong> white cup.</em></p>
+        <p><em>Lay the plastic bottle <strong>down</strong>.</em></p>
+    </div>
+    
+    <div class="video-grid">
+        <div class="video-container">
+            <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/kaist_nonprehensile_converted_externally_to_rlds_Flip_a_ceramic_cup_180_degrees_ep59.mp4" controls preload="metadata" aria-label="Flip cup"></video>
+            <p><em>Flip a ceramic cup 180 degrees</em></p>
+        </div>
+        <div class="video-container">
+            <video src="https://ericsxt.github.io/robotics-annotation-guide/videos/bc_z_stack_cups_on_top_of_each_othe_ep455.mp4" controls preload="metadata" aria-label="Stack cups nested"></video>
+            <p><em>Stack blue cup into white cup</em></p>
+        </div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>📚 Quick Reference</h2>
+    
+    <h3>Key Vocabulary</h3>
+    <table>
+        <tr><th><span class="highlight">Chinese</span></th><th><span class="highlight">English</span></th></tr>
+        <tr><td><strong>夹爪</strong></td><td>gripper / claw</td></tr>
+        <tr><td><strong>抓手</strong></td><td>gripper</td></tr>
+        <tr><td><strong>前进</strong></td><td>forward</td></tr>
+        <tr><td><strong>后退</strong></td><td>backward</td></tr>
+        <tr><td><strong>左侧</strong></td><td>left side</td></tr>
+        <tr><td><strong>右侧</strong></td><td>right side</td></tr>
+        <tr><td><strong>更近的一侧</strong></td><td>closer side</td></tr>
+        <tr><td><strong>更远的一侧</strong></td><td>further side</td></tr>
+        <tr><td><strong>前方</strong></td><td>front</td></tr>
+        <tr><td><strong>后方</strong></td><td>back / behind</td></tr>
+        <tr><td><strong>顺时针</strong></td><td>clockwise</td></tr>
+        <tr><td><strong>逆时针</strong></td><td>counterclockwise</td></tr>
+    </table>
+    
+    <h3>🎯 Key Rules Summary</h3>
+    <ul>
+        <li><strong>Always describe from ROBOT'S PERSPECTIVE</strong></li>
+        <li><strong>Use "closer side" / "further side"</strong> when direction is ambiguous</li>
+        <li><strong>Specify exact contact region</strong> (handle, rim, top, bottom, middle)</li>
+        <li><strong>Disambiguate objects</strong> with color, position, or layer</li>
+        <li><strong>Describe final pose clearly</strong> (upright, flat, upside down)</li>
+        <li><strong>Include direction, count, and movement</strong> for rotations</li>
+    </ul>
+</div>
+
+<div class="note">
+    <strong>📝 NOTE:</strong> This is the English translation of the original Chinese annotation guide. All videos are embedded from the original source and can be viewed directly in this document.
+</div>
+
+<footer style="margin-top: 40px; padding: 20px; text-align: center; color: #7f8c8d;">
+    <p><strong>Robot Manipulation Annotation Guide | English Version</strong></p>
+    <p>Based on: <a href="https://ericsxt.github.io/robotics-annotation-guide/">https://ericsxt.github.io/robotics-annotation-guide/</a></p>
+</footer>
+
+</body>
+</html>
